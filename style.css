@@ -1,0 +1,71 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+.point-orange {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: orangered;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+nav :hover {
+    background-color: orangered;
+    border-radius: 15px;
+}
+ul :hover {
+    background-color: orangered;
+    border-radius: 8px;
+}
+ul {
+    display: flex;
+    list-style: none;
+}
+li {
+    margin: 7px;
+}
+ .accueil {
+    display: flex;
+    height: 90vh;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    align-items: center;
+    flex-direction: column;
+    background-image: url('arbre.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+button {
+    padding: 10px;
+    border-radius: 80px;
+    background-color: orangered;
+    border: none;
+    color: white;
+    border-width: 8px;
+    cursor: pointer;
+}
+h3{
+    font-size: 45px;
+}
+div{
+    width: 300px;
+    border: 1px solid black;
+}
+div img{
+    width: 100%;
+}
+.card{
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    margin: 8px;
+}
